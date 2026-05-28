@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>assets/telegram_icon.png</file>
+        <file>assets/whatsapp_icon.png</file>
+    </qresource>
+    <qresource prefix="/avatars">
+        <file>assets/profile_avatar.png</file>
+    </qresource>
+</RCC>

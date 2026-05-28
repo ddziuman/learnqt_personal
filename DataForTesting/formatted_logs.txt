@@ -1,0 +1,6 @@
+INFO: Do stuff1
+WORK: Finish 2 TZ
+ERROR: tired af
+WARNING: sleepy
+INFO: Do stuff2
+WARNING: very sleepy, fr
